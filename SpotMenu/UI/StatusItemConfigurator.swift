@@ -18,6 +18,9 @@ final class StatusItemConfigurator {
         )
         let hostingView = NSHostingView(rootView: view)
         hostingView.translatesAutoresizingMaskIntoConstraints = false
+        hostingView.wantsLayer = true
+        hostingView.layer?.contentsScale =
+            NSScreen.main?.backingScaleFactor ?? 2.0
         hostingView.layout()
 
         if let button = statusItem.button {

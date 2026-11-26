@@ -46,28 +46,14 @@ struct StatusItemView: View {
             }
 
             if displayOptions.showText {
-                if displayOptions.showCompact {
-                    VStack(spacing: -2) {
-                        if displayOptions.showArtist {
-                            Text(model.artist)
-                                .font(.system(size: 10, weight: menuBarPreferencesModel.fontWeightCompactTop.fontWeight))
-                        }
-                        if displayOptions.showTitle {
-                            Text(model.title)
-                                .font(.system(size: 9, weight: menuBarPreferencesModel.fontWeightCompactBottom.fontWeight))
-                        }
-                    }
-
-                } else {
-                    Text(
-                        model.buildText(
-                            displayOptions: displayOptions,
-                            font: NSFont.systemFont(ofSize: 13),
-                        )
+                Text(
+                    model.buildText(
+                        displayOptions: displayOptions,
+                        font: NSFont.menuBarFont(ofSize: 14),
                     )
-                    .font(.system(size: 13, weight: menuBarPreferencesModel.fontWeightNormal.fontWeight))
-                }
-
+                )
+                .font(Font(NSFont.menuBarFont(ofSize: 14)))
+                .fontWeight(.regular)
             }
         }
     }

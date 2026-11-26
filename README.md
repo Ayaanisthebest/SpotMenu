@@ -1,3 +1,15 @@
+> **This is a modified copy of [kmikiy/SpotMenu](https://github.com/kmikiy/SpotMenu).**
+> The original project is the work of its authors. This copy adds my own changes on top of upstream commit `a114819` and is not affiliated with or endorsed by them.
+
+## My changes
+
+- **Menu bar text:** uses the system menu bar font at one size, in place of the two-line compact layout.
+- **Sharper rendering:** the status item layer follows the screen's scale factor.
+
+The upstream README follows. Its download links and badges point to the original project, not to this copy.
+
+---
+
 # SpotMenu
 
 **Spotify & Apple Music in your macOS menu bar**
